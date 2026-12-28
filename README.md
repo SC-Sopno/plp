@@ -25,3 +25,12 @@ A single-file, browser-based **PixelLab (`.plp` / `.zip`)** project editor built
 
 ## License
 Add your preferred license (for example, MIT) before publishing.
+
+
+## Author & Contact
+- **Creator:** Sopno Chakrobortty (`SC_Sopno`)
+- **Location:** Jhenaidah,Bangladesh
+- **Facebook:** https://facebook.com/SopnoChakrobortty
+- **YouTube:** https://youtube.com/@SC_Sopno
+- **Instagram:** https://instagram.com/sc_sopno
+- **Email:** sopnochakrobortty@gmail.com
